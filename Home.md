@@ -19,6 +19,7 @@ _cve-poc   NodePort   10.106.39.22   <none>        8090:32090/TCP,8095:32095/TCP
 _cve-web   NodePort   10.98.87.54    <none>        8080:32080/TCP                  16d   io.kompose.service=cve-web_
 
 
+![Drawing](https://github.com/allwaysbeginner-com/log4j-kubernetes/blob/main/IMG_0009.PNG)
 
 
 
